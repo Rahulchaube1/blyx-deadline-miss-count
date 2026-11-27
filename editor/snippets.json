@@ -1,0 +1,12 @@
+{
+  "deadline_miss_count": {
+    "prefix": "deadline_miss_count",
+    "body": "deadline_miss_count(${1:duration}, ${2:deadline})",
+    "description": "Deadline Miss Count \u00b7 Count jobs missing absolute deadlines on one nonpreemptive worker in the supplied dispatch order."
+  },
+  "Import deadline_miss_count": {
+    "prefix": "use_deadline_miss_count",
+    "body": "use vendor::deadline_miss_count::deadline_miss_count;",
+    "description": "Import the installed Deadline Miss Count module"
+  }
+}

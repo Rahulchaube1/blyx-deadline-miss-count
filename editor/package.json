@@ -1,0 +1,28 @@
+{
+  "name": "blyx-deadline-miss-count",
+  "displayName": "Deadline Miss Count for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Count jobs missing absolute deadlines on one nonpreemptive worker in the supplied dispatch order.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/deadline_miss_count.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-deadline-miss-count.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
