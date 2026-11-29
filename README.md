@@ -6,6 +6,9 @@ Count jobs missing absolute deadlines on one nonpreemptive worker in the supplie
 
 Systems, queues and reliability · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-deadline-miss-count](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-deadline-miss-count.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-deadline-miss-count)
+
 ## Function
 
 ```blyx
